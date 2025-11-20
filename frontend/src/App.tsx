@@ -1,38 +1,32 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+/**
+ * App.tsx
+ *
+ * Root component of the application.
+ * This file defines the top-level component rendered by React.
+ *
+ * For now, the application displays only the NewPatientIntake form page.
+ * As the project expands, routing (e.g., React Router) will be added here
+ * to manage multiple pages such as:
+ *  - Intake form
+ *  - PHQ-9 questionnaire
+ *  - GAD-7 questionnaire
+ *  - QR code landing page
+ *  - Admin dashboard (optional)
+ */
 
+import NewPatientIntake from "./pages/NewPatientIntake";
+
+/**
+ * App Component
+ *
+ * The main entry point for rendering the UI.
+ * Currently returns the NewPatientIntake component directly, but will
+ * later be replaced with a router-based layout when multiple pages exist.
+ */
 function App() {
-  const [count, setCount] = useState(0)
-
-  return (
-    <>
-      <h1 className="text-4xl font-bold text-blue-600">
-        Tailwind is working!
-      </h1>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+  return <NewPatientIntake />;
 }
 
-export default App
+export default App;
+
+
